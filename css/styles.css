@@ -7,27 +7,36 @@
     --color-fondo-tarjeta: #ffffff; /* Fondo blanco para las tarjetas de proyectos */
     --color-texto: #1e293b;/* Color gris muy oscuro para las letras */
     --color-texto-header: black;/* Color negro para las letras de la barra superior o el header */
-    --radio-borde: 50px; /* Que tan redondas quiero las esquinas */
+    --radio-borde: 16px; /* Que tan redondas quiero las esquinas */
     --borde-boton: black;/* Color del borde de los botones */
     --color-sombra:orange;/* Color naranja para sombras principales */
+    --color-sombra1: red;/* Color rojo para sombras de botones */
+    --color-sombra2:greenyellow;/* Color naranja para sombras de botones */
     --color-sombra-boton: blue;/* Color sombra azul para botones */
     --color-sombra-boton1: blue;/* Color sombra azul para el boton "Ver proyectos" */
     --color-sombra-boton2: darkorange;/* Color sombra para el boton "Contactar" */
-    --color-sombra-tag1: rgb(0, 247, 0);
-    --color-sombra-tag2: rgb(27, 176, 4);
+    --color-sombra-tag1: rgb(0, 247, 0);/* Sombra verde brillante para etiquetas tipo 1 "HTML" */
+    --color-sombra-tag2: rgb(0, 68, 255);/* Sombra azul oscuro para etiquetas tipo 2 "CSS" */
+    --color-sombra-tag3: red;/* Sombra azul oscuro para etiquetas tipo 3 "JavaScript" */
+    --color-sombra-tag4: orange;/* Sombra azul oscuro para etiquetas tipo 4 "Tailwind" */
+    --color-sombra-tag5: fuchsia;/* Sombra azul oscuro para etiquetas tipo 5 "Bootstrap" */
 }
 
+/* Paleta de colores para el modo oscuro de la pagina
+    Cuando cambian de tema automaticamente cambian los colores de la pagina */
 .oscuro {
-    --color-fondo-pagina: radial-gradient( rgb(65, 64, 64), black);
-    --color-fondo-header: linear-gradient(90deg, rgb(65, 64, 64), black);
-    --color-fondo-tarjeta: #1e291e;
-    --color-texto: #f1f5f9;
-    --color-texto-header: white;
-    --radio-borde: 16px;
+    --color-fondo-pagina: radial-gradient( rgb(65, 64, 64), black);/* Fondo circular de gris oscuro a negro */
+    --color-fondo-header: linear-gradient(90deg, rgb(65, 64, 64), black);/* Degradado para  la barra superior oscura */
+    --color-fondo-tarjeta: black;/* Tarjeatas de proyectos en color negro */
+    --color-texto: #f1f5f9;/* Letras casi blancas para que se vean bien y resalten sobre el fondo negro */
+    --color-texto-header: white;/* Letras blancas en la barra superior */
+    --radio-borde: 16px;/*  */
     --borde-boton: white;
     --color-sombra:cyan;
+    --color-sombra1:rgb(55, 255, 0);
+    --color-sombra2: fuchsia;
     --color-sombra-boton: aquamarine;
-    --color-sombra-boton1:mediumvioletred;
+    --color-sombra-boton1:rgb(193, 196, 0);
     --color-sombra-boton2:aqua;
 
 }
@@ -52,7 +61,12 @@ header {
     background: var(--color-fondo-header);
     box-shadow: 0 1px 2px rgb(0, 215, 215);
     color: var(--color-texto-header);
-    padding: 0.5rem 1rem;
+    padding: 8px 16px;
+}
+
+header a:hover {
+    box-shadow: 0 0 20px -1px var(--color-sombra);
+    border-radius: var(--radio-borde);
 }
 
 header, nav {
@@ -64,15 +78,6 @@ header, nav {
     min-height: 70px;
     align-items: center;
     gap: 0.75rem 1.25rem;
-}
-
-
-
-@media (min-width: 768px) {
-    header {
-        flex-wrap: nowrap;
-        padding: 0 2rem;
-    }
 }
 
 .logo {
@@ -108,9 +113,6 @@ header, nav {
     font-weight: bolder;
 }
 
-#boton-tema {
-    margin-right: 12px;
-}
 
 .menu1 {
     display: flex;
@@ -129,6 +131,10 @@ header, nav {
     max-width: 1100px;
     margin: 0 auto;
     padding: 32px 16px;
+}
+.cont-nom a:hover {
+    text-decoration: underline;
+    box-shadow: 0 0 20px -1px var(--color-sombra);
 }
 
 .nombre, .alias, .desnom {
@@ -163,7 +169,7 @@ header, nav {
     margin-bottom: 0;
 }
 
-#contact {
+#contact, #enviar {
     border-radius: var(--radio-borde);
     border-color: transparent;
     margin-top: 32px;
@@ -184,12 +190,30 @@ header, nav {
     margin-top: 32px;
     color: var(--color-texto);
     font-size: 14px;
-    background-color: dodgerblue;
+    background-color: rgba(0, 34, 255, 0.326);
     font-weight: bold;
     padding: 8px 15px;
     cursor: pointer;
     border: 1px solid var(--borde-boton);
     box-shadow: 0 0 20px -2px var(--color-sombra-boton1);
+}
+
+a:has(#contact):hover, a:has(#verp):hover {
+    box-shadow: none;
+    background-color: transparent;
+}
+
+#enviar:hover {
+    box-shadow: 0 0 20px -2px var(--color-sombra2);
+    border-radius: var(--radio-borde);
+}
+#verp:hover {
+    box-shadow: 0 0 20px -2px var(--color-sombra2);
+    border-radius: var(--radio-borde);
+}
+#contact:hover {
+    box-shadow: 0 0 20px -2px var(--color-sombra1);
+    border-radius: var(--radio-borde);
 }
 
 #foto-perfil {
@@ -233,16 +257,22 @@ img.cont-nom {
     margin: 0 auto;
     padding: 0 8px;
     margin-top: 3%;
+
 }
 
 .container h2 {
     font-size: xx-large; /*Tamaño de fuente para el título*/
     text-align: center;/*Alineación del titulo*/
+    text-shadow: 0 2px 6px var(--color-sombra);
 }
 
 .container p {
     text-align: center;
     font-weight: 500;
+}
+
+.proyecto h2 {
+    text-shadow: 0 2px 6px var(--color-sombra);
 }
 
 .t-proyectos {
@@ -264,6 +294,7 @@ img.cont-nom {
 .t-proyectos h2 {
     font-weight: bold;
     font-size: medium;
+    text-shadow: 0 2px 6px var(--color-sombra);
 }
 
 .t-proyectos p {
@@ -335,21 +366,38 @@ img.cont-nom {
     box-shadow: 0 0 20px -2px var(--color-sombra-tag2);
 }
 
+#s3 {
+    border: 1px solid var(--borde-boton);
+    box-shadow: 0 0 20px -2px var(--color-sombra-tag3);
+}
+
+#s4 {
+    border: 1px solid var(--borde-boton);
+    box-shadow: 0 0 20px -2px var(--color-sombra-tag4);
+}
+
+#s5 {
+    border: 1px solid var(--borde-boton);
+    box-shadow: 0 0 20px -2px var(--color-sombra-tag5);
+}
+
 .contactar {
     width: 100%;
     border: 1px solid gray;
     padding: 32px 16px;
-    justify-content: center;
     display: flex;
     border: 1px solid var(--borde-boton);
     box-shadow: 0 2px 15px -2px var(--color-sombra-boton);
 }
 
+.contacto h2 {
+    text-shadow: 0 2px 6px var(--color-sombra);
+}
 .contacto form {
-    width: 320px;
+    width: 100%;
     max-width: 100%;
     margin: 0 auto;
-    text-align: left;
+    text-align: center;
 }
 
 .contacto label {
@@ -368,6 +416,7 @@ img.cont-nom {
     border: 1px solid black;
     margin: 8px;
     border-radius: 5px;
+    box-shadow: 0 0 20px -2px var(--color-sombra-boton1);
 }
 
 .contacto textarea {
@@ -380,18 +429,162 @@ img.cont-nom {
     height: 80px;
     resize: vertical;
     border-radius: 5px;
+    box-shadow: 0 0 20px -2px var(--color-sombra-boton1);
 }
 
 #enviar {
-    display: inline-block;
+    display: block;
     width: auto;
-    margin-top: 6px;
-    padding: 4px 12px;
+    margin: 16px auto 0;
+    margin-top: 50px;
+    padding: 5px 12px;
     text-align: center;
     cursor: pointer;
+    box-shadow: 0 0 20px -2px var(--color-sombra-boton1);
+    color: var(--color-texto);
+    background-color: rgba(0, 98, 255, 0.326);
+
+}
+
+
+
+/* Pie de página: footer */
+
+.pie-pagina {
+    margin-top: 96px; /* Separav el footer del contenido de arriba para que no quede pegado */
+    background: var(--color-fondo-header); /* Reutiliza el fondo del header */
+    color: var(--color-texto);/* Adapta el color del texto al modo clao o al modo oscuro */
+    box-shadow: 0 -1px 2px rgb(0, 215, 215);/* Linea que separa el cierre de la pagina */
+    padding: 36px 20px 18px;
+    position: relative;
+    width: 100%;
+}
+
+.pie-contenido {
+    max-width: 1100px;/* Mismo ancho que la sección */
+    margin: 0 auto; /* centra el bloque */
+    display: grid;
+    grid-template-columns: minmax(0, 1fr); /* En celular se verá 1 columna */
+    gap: 28px;
+}
+
+.pie-texto {
+    margin-top: 10px;
+    font-size: small;
+    line-height: 1.5; /* Da aire entre lineas para que sea mas facil leer */
+    max-width: 340px;
+}
+
+.pie-enlaces h3 {
+    margin: 0 0 12px;
+    font-size: medium;
+}
+
+.pie-enlaces ul {
+    list-style: none;/* Quita los puntos negros de la lista */
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px; /* Espacio vertical entre cada enlace */
+}
+
+.pie-enlaces a {
+    text-decoration: none;
+    color: inherit;
+    font-size: small;
+    display: inline-block;
+    padding: 2px 0;
+}
+
+.pie-enlaces a:hover {
+    text-decoration: underline;
+    text-shadow: 0 1px 6px var(--color-sombra);
+}
+
+.pie-base {
+    max-width: 1100px;
+    margin: 28px auto 0;
+    padding-top: 16px;
+    text-align: center;
+    font-size: small;
+    border-top: 1px solid rgb(0, 215, 215);
+}
+
+.pie-base p {
+    margin: 0 auto;
+}
+
+.contenedor-contacto {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 16px;
+    align-items: stretch;
+}
+
+.contenedor-contacto .contactar {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 28px 20px;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--borde-boton);
+    border-radius: var(--radio-borde);
+    box-shadow: 0 2px 15px -2px var(--color-sombra-boton);
+}
+
+.info-ubicacion {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    border: 1px solid var(--borde-boton);
+    box-shadow: 0 2px 15px -2px var(--color-sombra-boton);
+    padding: 28px 20px;
+    color: var(--color-texto);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.info-ubicacion h3 {
+    margin: 0 0 10px;
+    font-size: x-large;
+    text-align: left;
+    text-shadow: 0 2px 6px var(--color-sombra);
+}
+
+.info-ubicacion p {
+    margin: 0;
+    font-size: medium;
+    line-height: 1.5;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.mapa-contenedor {
+    margin-top: auto;
+    padding-top: 12px;
+}
+
+.mapa-contenedor iframe {
+    width: 100%;
+    height: 250px;
+    border: 1px solid var(--borde-boton);
+    border-radius: 12px;
+    display: block;
 }
 
 @media (min-width: 768px) {
+    header {
+        flex-wrap: nowrap;
+        padding: 0 32px;
+    }
+
     .cont-nom {
         flex-direction: row;
         justify-content: space-between;
@@ -409,23 +602,33 @@ img.cont-nom {
         margin: 0;
     }
 
-    .contactar {
-        width: 100%;
-        padding: 16px;
+    .pie-pagina {
+        padding: 40px 32px 24px;
     }
-}
 
-/* Vista en tablets */
-@media (min-width: 768px) {
+    .pie-contenido {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px 36px;
+        align-items: start;
+    }
+
     .t-proyectos {
         grid-template-columns: repeat(2, 1fr);
         gap: 20px;
     }
-    
-    .contactar {
-        max-width: 500px;
-        margin: 0 auto;
-        padding: 32px;
+
+    .contenedor-contacto {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+        padding: 0 24px;
+    }
+
+    .contenedor-contacto .contactar, .info-ubicacion {
+        padding: 32px 24px;
+    }
+
+    .mapa-contenedor iframe {
+        height: 240px;
     }
 }
 
@@ -440,5 +643,19 @@ img.cont-nom {
     
     .contactar {
         max-width: 600px;
+    }
+
+    .pie-contenido {
+        grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1fr);
+        gap: 32px 40px;
+        align-items: start;
+    }
+
+    .contenedor-contacto {
+        gap: 32px;
+    }
+
+    .mapa-contenedor iframe {
+        height: 250px;
     }
 }

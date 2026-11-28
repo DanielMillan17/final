@@ -7,37 +7,41 @@
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <header class="apartado-superior">
-        <nav class="menu1">
-            <span class="logo">DM</span>
-            <div class="menu">
+    <header class="apartado-superior"><!-- Barra superior con logo, enlaces de navegación y botones -->
+        <nav class="menu1"><!-- Contenedor flexible del menu en esta pagina -->
+            <span class="logo">DM</span><!-- Marca o iniciales -->
+            <div class="menu"><!-- Enlaces para cambiar entre paginas -->
                 <a href="index.html">Sobre mí</a>
                 <a href="index2.html">Proyectos</a>
                 <a href="index3.html">Contacto</a>
             </div>
-            <button id="boton-tema">Cambiar Tema</button>
-            <a href="documentos/Hoja_de_vida_Daniel_Millan.pdf" download="Hoja_de_vida_Daniel_Millan.pdf"><button id="boton-cv">Descargar CV</button></a>
+            <a><button id="boton-tema">Cambiar Tema</button></a><!-- Boton que activa o desactiva el tema oscuro mediante el archivo tema.js -->
+            <a href="documentos/Hoja_de_vida_Daniel_Millan.pdf" download="Hoja_de_vida_Daniel_Millan.pdf"><button id="boton-cv">Descargar CV</button></a><!-- Enlace con atributo download para descaragr el PDF de la hoja de vida -->
         </nav>
     </header>
-
+    <!-- Título y descripción principal de la sección de proyectos -->
     <section class="proyecto">
-        <div class="descripcionp">
+        <div class="descripcionp"><!-- Con <br> forzo un salto de linea dentro del titulo -->
             <h2 class="descripcionp" id="titulo-proyectos">Proyectos de mi <br>  portafolio</h2>
             <p class="descripcionp" id="parrafo">Aqui encontrarás los proyectos que he realizado en mi portafolio.</p>
         </div>
     </section>
-
+    <!-- Listado de los proyectos en una cuadricula-->
     <section class="container">
-        <div class="t-proyectos">
+        <div class="t-proyectos"><!-- Contenedor grid de las tarjeta -->
+            <!-- Tarjeta de proyecto 1: con target="_blank" abres el proyecto en otra pestaña sin cerrar la de la pagina principal -->
             <div class="t-proyecto" id="p1">
                 <a href="p1/index.html" target="_blank"><img src="img/proyecto1.png"  alt="proyecto 1"></a>
                 <a href="p1/index.html" target="_blank"><h2 >Proyecto 1</h2></a>
                 <p>Interfaz web con tarjeta de presentación personal y gestor de lista de tareas con diseño adaptable.</p>
+                <!-- Etiquetas de tecnologia utilizadas -->
                 <div  class="tags-proyecto">
                     <span id="s1">HTML</span>
-                    <span id="s5">Tailwind</span>
+                    <span id="s2">CSS</span>
+                    <span id="s4">Tailwind</span>
                 </div>
             </div>
+            <!-- Tarjeta del proyecto 2 -->
             <div class="t-proyecto" id="p2">
                 <a href="p2/boostrap/index.html" target="_blank"><img src="img/proyecto2.png"  alt="proyecto 2"></a>
                 <a href="p2/boostrap/index.html" target="_blank"><h2 >Proyecto 2</h2></a>
@@ -45,8 +49,10 @@
                 <div  class="tags-proyecto">
                     <span id="s1">HTML</span>
                     <span id="s2">CSS</span>
+                    <span id="s5">Bootstrap</span>
                 </div>
             </div>
+            <!-- Tarjeta del proyecto 3 -->
             <div class="t-proyecto" id="p3">
                 <a href="p3/index.html" target="_blank"><img src="img/proyecto3.png"  alt="proyecto 3"></a>
                 <a href="p3/index.html" target="_blank"><h2 >Proyecto 3</h2></a>
@@ -54,8 +60,10 @@
                 <div  class="tags-proyecto">
                     <span id="s1">HTML</span>
                     <span id="s2">CSS</span>
+                    <span id="s4">Tailwind</span>
                 </div>
             </div>
+            <!-- Tarjeta del proyecto 4 -->
             <div class="t-proyecto" id="p4">
                 <a href="p4/indexActivity.html" target="_blank"><img src="img/proyecto4.png"  alt="proyecto 4"></a>
                 <a href="p4/indexActivity.html" target="_blank"><h2 >Proyecto 4</h2></a>
@@ -65,27 +73,64 @@
                     <span id="s2">CSS</span>
                 </div>
             </div>
+            <!-- Tarjeta del proyecto 5 -->
             <div class="t-proyecto" id="p5">
                 <a href="p5/index.html" target="_blank"><img src="img/proyecto5.png"  alt="proyecto 5"></a>
                 <a href="p5/index.html" target="_blank"><h2 >Proyecto 5</h2></a>
                 <p>Interfaz con barra lateral de navegación, secciones de inicio, misión y visión, catálogo de servicios/proyectos y vista de contacto.</p>
                 <div  class="tags-proyecto">
                     <span id="s1">HTML</span>
+                    <span id="s2">CSS</span>
                 </div>
             </div>
+            <!-- Tarjeta del proyecto 6  -->
             <div class="t-proyecto" id="p6">
                 <a href="p6/index.html" target="_blank"><img src="img/proyecto6.png"  alt="proyecto 6"></a>
                 <a href="p6/index.html" target="_blank"><h2 >Proyecto 6</h2></a>
                 <p>Sección principal de inicio con barra de navegación, propuesta de valor, tarjetas de soluciones en la nube, ciberseguridad y analítica, además de cambio de tema.</p>
                 <div  class="tags-proyecto">
                     <span id="s1">HTML</span>
+                    <span id="s2">CSS</span>
+                    <span id="s3">JavaScript</span>
                 </div>
             </div>
         </div>
     </section>
 
-    
+    <!-- Pie de pagina o footer -->
+    <footer class="pie-pagina">
+        <div class="pie-contenido">
+            <div class="pie-marca"><!--Columna 1: quien soy y que hago -->
+                <span class="logo">DM</span>
+                <p class="pie-texto">
+                    Daniel Millan · Aprendiz de Desarrollo enfocado a crear interfaces web claras, rápidas y adaptables.
+                </p>
+            </div>
 
+            <div class="pie-enlaces"><!-- Columna 2: navegacion rápida entre las paginas -->
+                <h3>Navegación</h3>
+                <ul>
+                    <li><a href="index.html">Sobre mí</a></li>
+                    <li><a href="index2.html">Proyectos</a></li>
+                    <li><a href="index3.html">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="pie-enlaces"><!-- Columna 3: accesos útiles y  enlaces externos -->
+                <h3>Enlaces</h3>
+                <ul>
+                    <li><a href="documentos/Hoja_de_vida_Daniel_Millan.pdf" download="Hoja_de_vida_Daniel_Millan.pdf">Descargar CV</a></li>
+                    <li><a href="index2.html">Ver proyectos</a></li>
+                    <li><a href="index3.html">Enviar mensaje</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="pie-base"><!-- Derechos de autor -->
+            <p>© 2026 Daniel Millan. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <!-- Script que controla el cambio entre el color por defecto de la pagina y el modo oscuro -->
     <script src="tema.js"></script>
 </body>
 </html>

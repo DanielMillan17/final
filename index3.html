@@ -7,44 +7,90 @@
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <header class="apartado-superior">
-        <nav>
-            <span class="logo">DM</span>
-            <div class="menu">
+    <header class="apartado-superior"><!-- Barra superior con logo, enlaces de navegación y botones -->
+        <nav class="menu1"><!-- Contenedor flexible del menu en esta pagina -->
+            <span class="logo">DM</span><!-- Marca o iniciales -->
+            <div class="menu"><!-- Enlaces para cambiar entre paginas -->
                 <a href="index.html">Sobre mí</a>
                 <a href="index2.html">Proyectos</a>
                 <a href="index3.html">Contacto</a>
             </div>
-            <button id="boton-tema">Cambiar Tema</button>
-            <a href="documentos/Hoja_de_vida_Daniel_Millan.pdf" download="Hoja_de_vida_Daniel_Millan.pdf"><button id="boton-cv">Descargar CV</button></a>
+            <a><button id="boton-tema">Cambiar Tema</button></a><!-- Boton que activa o desactiva el tema oscuro mediante el archivo tema.js -->
+            <a href="documentos/Hoja_de_vida_Daniel_Millan.pdf" download="Hoja_de_vida_Daniel_Millan.pdf"><button id="boton-cv">Descargar CV</button></a><!-- Enlace con atributo download para descaragr el PDF de la hoja de vida -->
         </nav>
     </header>
 
-
+    <!-- Enacebzado principal de la pagina de contacto -->
     <section class="contacto">
         <div class="descripcionc">
             <h2 class="descripcionc" id="titulo-contacto">¡Contáctame!</h2>
             <p class="descripcionc" id="parrafo">Aqui podrás contactarme, solicitar tus cotizaciones <br> y enviar tus comentarios acerca de a información de esta web.</p>
         </div>
     </section>
+    <!-- Sección del formulario de contacto -->
+    <div class="contenedor-contacto">
+        <section class="contactar">
+            <form class="contacto">
+                <label class="contacto" for="nombre">Nombre: <br></label><!-- Etiqueta y campo para el nombre (con el for="nombre" se vincula el texto con el input id="nombre") -->
+                <input class="contacto"  type="text" id="nombre" placeholder="Ingresa tu nombre..." required>
+                <br><br>
+                
+                <label class="contacto" for="correo">Correo: <br> </label><!-- Etiqueta y campo para el correo (con el type="email" verifica que si tenga un formato de correo) -->
+                <input class="contacto" type="email" id="correo" placeholder="nombre@correo.com" required>
+                <br><br>
+                <!-- Etiqueta y cuadro multilinea para escribir un mensaje -->
+                <label class="contacto" for="mensaje">Mensaje: <br></label>
+                <textarea class="contacto"  name="mensaje" id="mensaje" placeholder="Ingresa texto..." required></textarea>
+                <br>
+                <!-- Boton para enviar los datos del formulario -->
+                <button class="contacto" id="enviar" type="submit">Enviar</button>
+            </form>
+        </section>
+        <section class="info-ubicacion">
+            <h3>Información de contacto</h3>
+            <p><strong>Ubicación: </strong> Copacabana, Antioquia</p>
+            <p><strong>Teléfono: </strong> +57 302 275 0086</p>
+            <p><strong>Correo: </strong> demj1709@gmail.com</p>
+            <p><strong>Horario: </strong>Lunes a viernes 8:00 - 16:00</p>
 
-    <section class="contactar">
-        <form class="contacto">
-            <label class="contacto" for="nombre">Nombre: <br></label>
-            <input class="contacto"  type="text" id="nombre" placeholder="Ingresa tu nombre..." required>
-            <br><br>
-            
-            <label class="contacto" for="correo">Correo: <br> </label>
-            <input class="contacto" type="email" id="correo" placeholder="nombre@correo.com" required>
-            <br><br>
+            <div class="mapa-contenedor">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63444.49078547155!2d-75.54627785816517!3d6.357704675054403!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e44256b9737c32f%3A0xdc480cab341bcf4a!2sCopacabana%2C%20Antioquia!5e0!3m2!1ses-419!2sco!4v1795903347492!5m2!1ses-419!2sco" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+        </section>
+    </div>
 
-            <label class="contacto" for="mensaje">Mensaje: <br></label>
-            <textarea class="contacto"  name="mensaje" id="mensaje" placeholder="Ingresa texto..." required></textarea>
-            <br>
-            
-            <button class="contacto" id="enviar">Enviar</button>
-        </form>
-    </section>
+    <footer class="pie-pagina">
+        <div class="pie-contenido">
+            <div class="pie-marca"><!--Columna 1: quien soy y que hago -->
+                <span class="logo">DM</span>
+                <p class="pie-texto">
+                    Daniel Millan · Aprendiz de Desarrollo enfocado a crear interfaces web claras, rápidas y adaptables.
+                </p>
+            </div>
+
+            <div class="pie-enlaces"><!-- Columna 2: navegacion rápida entre las paginas -->
+                <h3>Navegación</h3>
+                <ul>
+                    <li><a href="index.html">Sobre mí</a></li>
+                    <li><a href="index2.html">Proyectos</a></li>
+                    <li><a href="index3.html">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="pie-enlaces"><!-- Columna 3: accesos útiles y  enlaces externos -->
+                <h3>Enlaces</h3>
+                <ul>
+                    <li><a href="documentos/Hoja_de_vida_Daniel_Millan.pdf" download="Hoja_de_vida_Daniel_Millan.pdf">Descargar CV</a></li>
+                    <li><a href="index2.html">Ver proyectos</a></li>
+                    <li><a href="index3.html">Enviar mensaje</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="pie-base"><!-- Derechos de autor -->
+            <p>© 2026 Daniel Millan. Todos los derechos reservados.</p>
+        </div>
+    </footer>
 
     <script src="tema.js"></script>
 </body>

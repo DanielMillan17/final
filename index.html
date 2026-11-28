@@ -8,58 +8,106 @@
     <link rel="stylesheet" href="">
 </head>
 <body>
-    <header class="apartado-superior">
-        <nav>
-            <span class="logo">DM</span>
-            <div class="menu">
+    <header class="apartado-superior"><!-- Barra superior con logo, enlaces de navegación y botones -->
+        <nav class="menu1"><!-- Contenedor flexible del menu en esta pagina -->
+            <span class="logo">DM</span> <!-- Marca o iniciales -->
+            <div class="menu"><!-- Enlaces para cambiar entre paginas -->
                 <a href="index.html">Sobre mí</a>
                 <a href="index2.html">Proyectos</a>
                 <a href="index3.html">Contacto</a>
             </div>
-            <button id="boton-tema">Cambiar Tema</button>
-            <a href="documentos/Hoja_de_vida_Daniel_Millan.pdf" download="Hoja_de_vida_Daniel_Millan.pdf"><button id="boton-cv">Descargar CV</button></a>
+            <a><button id="boton-tema">Cambiar Tema</button></a><!-- Boton que activa o desactiva el tema oscuro mediante el archivo tema.js -->
+            <a href="documentos/Hoja_de_vida_Daniel_Millan.pdf" download="Hoja_de_vida_Daniel_Millan.pdf"><button id="boton-cv">Descargar CV</button></a><!-- Enlace con atributo download para descaragr el PDF de la hoja de vida -->
         </nav>
     </header>
 
-    <section class="cont-nom">
+    <section class="cont-nom"><!-- Sección principal de l apresentación personal -->
         <div class="info-perfil">
-            <h1 class="nombre">Hola, soy</h1>
-            <h2 class="nombre" id="nom1">Daniel Millan</h2>
-            <span class="alias">Aprendiz de Desarrollo</span>
-            <p class="desnom">Creo experiencias modernas, rápidas y accesibles <br> utilizando las mejores tecnologias</p>
+            <h1 class="nombre">Hola, soy</h1><!-- Saludo principal -->
+            <h2 class="nombre" id="nom1">Daniel Millan</h2><!-- Nombre destacado -->
+            <span class="alias">Aprendiz de Desarrollo</span><!-- Rol en una etiqueta pequeña o corta -->
+            <p class="desnom">Creo experiencias modernas, rápidas y accesibles <br> utilizando las mejores tecnologias</p> <!-- Pequeña descripción de lo que hago -->
+            <!-- Botones de acción hacia la pagina proyectos y la pagina de contacto -->
             <a href="index2.html"><button id="verp">Ver proyectos ➡️</button></a>
             <a href="index3.html"><button id="contact">Contactar 📧</button></a>
-
         </div>
+        <!-- Imagen del perfil dentro del circulo -->
         <img src="img/perfil.jpeg" alt="DM" id="foto-perfil" class="cont-nom">
     </section>
 
 
-
-    <section class="container"> <!--Contenedor para ponerle-->
+    <!-- Sección de proyectos destacados en la portada -->
+    <section class="container"> <!--Contenedor principal de la sección-->
         <h2>Proyectos Destacados</h2>
         <p>Aqui encontraás algunas de mis mejores creaciones.</p>
+        <!-- Cuadricula con las tarjetas de los proyectos destacados -->
         <div class="t-proyectos">
-            <div class="t-proyecto" id="p1">
+            <div class="t-proyecto" id="p1"><!-- Proyecto 1: con target="_blank" se abre una pestaña nueva sin cerrar o cambiar la pagina principal -->
                 <a href="p1/index.html" target="_blank"><img src="img/proyecto1.png"  alt="proyecto 1"></a>
                 <a href="p1/index.html" target="_blank"><h2 >Proyecto 1</h2></a>
                 <p>Interfaz web con tarjeta de presentación personal y gestor de lista de tareas con diseño adaptable.</p>
+                <!-- Etiquetas de tecnologia utilizadas -->
+                <div  class="tags-proyecto">
+                    <span id="s1">HTML</span>
+                    <span id="s6">Tailwind</span>
+                </div>
             </div>
+            <!-- Proyecto 2 -->
             <div class="t-proyecto" id="p2">
                 <a href="p2/boostrap/index.html" target="_blank"><img src="img/proyecto2.png"  alt="proyecto 2"></a>
                 <a href="p2/boostrap/index.html" target="_blank"><h2 >Proyecto 2</h2></a>
                 <p>Sitio web corporativo con cabecera de navegación, sección hero, tarjetas de servicios y portafolio en diseño adaptable.</p>
+                <div  class="tags-proyecto">
+                    <span id="s1">HTML</span>
+                    <span id="s2">CSS</span>
+                </div>
             </div>
+            <!-- Proyecto 3 -->
             <div class="t-proyecto" id="p3">
                 <a href="p3/index.html" target="_blank"><img src="img/proyecto3.png"  alt="proyecto 3"></a>
                 <a href="p3/index.html" target="_blank"><h2 >Proyecto 3</h2></a>
                 <p>Diseño de perfil profesional y currículo web con distribución en columnas, barras de habilidades, experiencia, formación y descarga de CV.</p>
+                <div  class="tags-proyecto">
+                    <span id="s1">HTML</span>
+                    <span id="s2">CSS</span>
+                </div>
             </div>
         </div>
     </section>
 
-    
+    <footer class="pie-pagina">
+        <div class="pie-contenido">
+            <div class="pie-marca"><!--Columna 1: quien soy y que hago -->
+                <span class="logo">DM</span>
+                <p class="pie-texto">
+                    Daniel Millan · Aprendiz de Desarrollo enfocado a crear interfaces web claras, rápidas y adaptables.
+                </p>
+            </div>
 
+            <div class="pie-enlaces"><!-- Columna 2: navegacion rápida entre las paginas -->
+                <h3>Navegación</h3>
+                <ul>
+                    <li><a href="index.html">Sobre mí</a></li>
+                    <li><a href="index2.html">Proyectos</a></li>
+                    <li><a href="index3.html">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="pie-enlaces"><!-- Columna 3: accesos útiles y  enlaces externos -->
+                <h3>Enlaces</h3>
+                <ul>
+                    <li><a href="documentos/Hoja_de_vida_Daniel_Millan.pdf" download="Hoja_de_vida_Daniel_Millan.pdf">Descargar CV</a></li>
+                    <li><a href="index2.html">Ver proyectos</a></li>
+                    <li><a href="index3.html">Enviar mensaje</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="pie-base"><!-- Derechos de autor -->
+            <p>© 2026 Daniel Millan. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <!-- Script que controla el cambio entre el color por defecto de la pagina y el modo oscuro -->
     <script src="tema.js"></script>
 </body>
 </html>
