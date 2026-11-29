@@ -30,62 +30,61 @@
     --color-fondo-tarjeta: black;/* Tarjeatas de proyectos en color negro */
     --color-texto: #f1f5f9;/* Letras casi blancas para que se vean bien y resalten sobre el fondo negro */
     --color-texto-header: white;/* Letras blancas en la barra superior */
-    --radio-borde: 16px;/*  */
-    --borde-boton: white;
-    --color-sombra:cyan;
-    --color-sombra1:rgb(55, 255, 0);
-    --color-sombra2: fuchsia;
-    --color-sombra-boton: aquamarine;
-    --color-sombra-boton1:rgb(193, 196, 0);
-    --color-sombra-boton2:aqua;
+    --radio-borde: 16px;/* Mantiene el redondeo de las esquinas en el modo oscuro */
+    --borde-boton: white;/* Borde blanco en los botones */
+    --color-sombra:cyan;/* Sombra cyan en modo oscuro */
+    --color-sombra1:rgb(55, 255, 0);/* Sombra verde neón en modo oscuro */
+    --color-sombra2: fuchsia;/* Sombra fucsia en modo oscuro*/
+    --color-sombra-boton: aquamarine;/* Sombra aguamarina para boteones del header */
+    --color-sombra-boton1:rgb(193, 196, 0);/* Sombra amarilla-lima para el boton de "Veer proyectos" */
+    --color-sombra-boton2:aqua;/* Sombra para el boton de "Contactar" */
 
 }
 
 * {
-    box-sizing: border-box; /*Calcula el ancho automaticamente de un elemento*/
+    box-sizing: border-box; /*Calcula el ancho y alto automaticamente incluyendo el paddin y los bordes */
 }
 
 body {
-    background: var(--color-fondo-pagina);
-    color: var(--color-texto);
-    min-height: 100dvh;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    font-size: medium;
-    padding: var(--espaciado);
-    margin: 0;
-    padding: 0;
+    background: var(--color-fondo-pagina);/* Aplica el fondo degradado o radial segun el tema de la pagina */
+    color: var(--color-texto); /* Color del texto en general de la pagina */
+    min-height: 100dvh;/* Altura minima igual al alto visible de la pantalla */
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;/* Tipografia o funete de la pagina en general */
+    font-size: medium; 
+    margin: 0;/* Quita las margenes definidas automaticamente por el navegador */
+    padding: 0;/* Quita rellenos definidos automaticamente por el navegador */
     width: 100%;
-    overflow-x: hidden;
+    overflow-x: hidden;/* Evita desplazamiento horizontal no deseado */
 }
 header {
-    background: var(--color-fondo-header);
-    box-shadow: 0 1px 2px rgb(0, 215, 215);
+    background: var(--color-fondo-header);/* Fondo del encabezado */
+    box-shadow: 0 1px 2px rgb(0, 215, 215);/* Linea de sombra debajo del header */
     color: var(--color-texto-header);
     padding: 8px 16px;
 }
 
 header a:hover {
-    box-shadow: 0 0 20px -1px var(--color-sombra);
+    box-shadow: 0 0 20px -1px var(--color-sombra);/* Sombra que se muestra al pasar el cursor por alguno de los elementos del menu del header */
     border-radius: var(--radio-borde);
 }
 
 header, nav {
-    display: flex;
-    flex-wrap: wrap;
+    display: flex;/* Distribuye los elementos en fila flexible */
+    flex-wrap: wrap;/* Permite que los elementos bajen de linea si no caben */
     width: 100%;
     max-width: 100%;
-    justify-content: space-between;
+    justify-content: space-between;/* Separa los elementos hacia los extremos */
     min-height: 70px;
-    align-items: center;
-    gap: 0.75rem 1.25rem;
+    align-items: center;/* Centra verticalmente los elementos */
+    gap: 0.75rem 1.25rem;/* Espacio entre lineas y columnas */
 }
 
 .logo {
     color: var(--color-texto);
-    text-shadow: 0 2px 2px var(--color-sombra);
+    text-shadow: 0 2px 2px var(--color-sombra);/* Sombra suave abajo del logo */
     font-weight: bold;
     font-size: x-large;
-    margin-right: auto;
+    margin-right: auto;/* Empuja el resto de los elementos hacia la derecha automaticamente */
 }
 
 .menu {
@@ -98,14 +97,14 @@ header, nav {
 }
 
 .menu a {
-    text-decoration: none;
-    color: inherit;
+    text-decoration: none;/* Quita el subrayado por defecto de los enlaces */
+    color: inherit;/* Hereda el color del contenedor padre */
 }
 
 #boton-tema, #boton-cv {
     padding: 8px 20px;
     border-radius: var(--radio-borde);
-    cursor: pointer;
+    cursor: pointer;/* Cambia el tipo de cursor al pasarlo por encima */
     border: 1px solid white;
     box-shadow: 0 2px 15px -2px var(--color-sombra-boton);
     background: cadetblue;
@@ -124,12 +123,12 @@ header, nav {
 
 .cont-nom {
     display: flex;
-    flex-direction: column-reverse; /* En móvil: foto arriba, texto abajo */
+    flex-direction: column-reverse; /* En móvil: se pone la foto arriba y el texto abajo */
     align-items: center;
     gap: 24px;
     width: 100%;
     max-width: 1100px;
-    margin: 0 auto;
+    margin: 0 auto;/* Centra el bloque horizontalmente */
     padding: 32px 16px;
 }
 .cont-nom a:hover {
@@ -154,7 +153,7 @@ header, nav {
 }
 
 #nom1 {
-    text-shadow: 0 5px 3px var(--color-sombra);
+    text-shadow: 0 5px 3px var(--color-sombra);/* Sombra marcada debajo del nombre principal */
 }
 
 .alias {
@@ -171,7 +170,6 @@ header, nav {
 
 #contact, #enviar {
     border-radius: var(--radio-borde);
-    border-color: transparent;
     margin-top: 32px;
     color: var(--color-texto);
     font-size: 14px;
@@ -186,33 +184,32 @@ header, nav {
 
 #verp {
     border-radius: var(--radio-borde);
-    border-color: transparent;
     margin-top: 32px;
     color: var(--color-texto);
     font-size: 14px;
-    background-color: rgba(0, 34, 255, 0.326);
+    background-color: rgba(0, 34, 255, 0.326);/* Fondo azul semitransparente */
     font-weight: bold;
     padding: 8px 15px;
     cursor: pointer;
     border: 1px solid var(--borde-boton);
     box-shadow: 0 0 20px -2px var(--color-sombra-boton1);
 }
-
+/* Evita que el <a> muestre sombra o un fondo rectangular extra al hacer el hover */
 a:has(#contact):hover, a:has(#verp):hover {
     box-shadow: none;
     background-color: transparent;
 }
 
 #enviar:hover {
-    box-shadow: 0 0 20px -2px var(--color-sombra2);
+    box-shadow: 0 0 20px -2px var(--color-sombra2);/* Cambia la sombra al pasar el cursor sobre el boton "Enviar" */
     border-radius: var(--radio-borde);
 }
 #verp:hover {
-    box-shadow: 0 0 20px -2px var(--color-sombra2);
+    box-shadow: 0 0 20px -2px var(--color-sombra2);/* Cambia la osmbra al pasar el cursor sobre el boton "Ver proyectos" */
     border-radius: var(--radio-borde);
 }
 #contact:hover {
-    box-shadow: 0 0 20px -2px var(--color-sombra1);
+    box-shadow: 0 0 20px -2px var(--color-sombra1);/* Cambia la sombra al pasar el cursor sobre el boton "Contactar" */
     border-radius: var(--radio-borde);
 }
 
@@ -220,10 +217,10 @@ a:has(#contact):hover, a:has(#verp):hover {
     width: 190px;
     height: 190px;
     max-width: 100%;
-    border-radius: 50%;
-    object-fit: cover;
+    border-radius: 50%;/* Recorta la foto en forma circular */
+    object-fit: cover;/* Ajusta la foto sin deformarla */
     display: block;
-    flex-shrink: 0;
+    flex-shrink: 0;/* Evita que se encoja dentro de contenedores de tipo flex */
     box-shadow: 0 0px 26px -2px var(--color-sombra);
     margin: 0 auto;
     cursor: pointer;
@@ -272,12 +269,12 @@ img.cont-nom {
 }
 
 .proyecto h2 {
-    text-shadow: 0 2px 6px var(--color-sombra);
+    text-shadow: 0 2px 6px var(--color-sombra);/* Sombra en el titulo de la seccion de proyectos */
 }
 
 .t-proyectos {
-    display: grid; /*Convierte la sección en tarjetas*/
-    grid-template-columns: 1fr;
+    display: grid; /*Convierte el contenedor de tarjetas en cuadricula */
+    grid-template-columns: 1fr;/* Se muestra una columna en pantallas pequeñas */
     justify-items: center; /*Organiza las tarjetas para que no se pongan a la izquierda una sobre otra*/
     gap: 24px; /*Es el espacio entre las tarjetas*/
     width: 100%;
@@ -309,7 +306,7 @@ img.cont-nom {
     text-align: center;
     display: block;
 }
-
+/* Tamaño y fondo común para las 6 tarjetas de los proyectos */
 .t-proyectos #p1, .t-proyectos #p2, .t-proyectos #p3, .t-proyectos #p4, .t-proyectos #p5, .t-proyectos #p6 {
     width: 350px;
     max-width: 100%;
@@ -318,6 +315,7 @@ img.cont-nom {
     background: var(--color-fondo-tarjeta);
 }
 
+/* Sombras individuales para cada tarjeta */
 .t-proyectos #p1 {
     box-shadow: 0 10px 26px -4px greenyellow;
 }
@@ -350,12 +348,13 @@ img.cont-nom {
 
 .tags-proyecto span {
     font-size: x-small;
-    padding: 3px 6px;
     border-radius: var(--radio-borde);
     border: 1px solid var(--borde-boton);
     margin: 10px 8px;
     padding: 2%;
 }
+
+/* Sombras de color para cada etiqueta de los lenguajes utiizados en cada proyecto */
 #s1 {
     box-shadow: 0 0 20px -2px var(--color-sombra-tag1);
     border: 1px solid var(--borde-boton);
@@ -383,7 +382,6 @@ img.cont-nom {
 
 .contactar {
     width: 100%;
-    border: 1px solid gray;
     padding: 32px 16px;
     display: flex;
     border: 1px solid var(--borde-boton);
@@ -427,7 +425,7 @@ img.cont-nom {
     background-color: whitesmoke;
     border: 1px solid black;
     height: 80px;
-    resize: vertical;
+    resize: vertical;/* Permite redimensionar verticalmente el area paar escribir el mensaje */
     border-radius: 5px;
     box-shadow: 0 0 20px -2px var(--color-sombra-boton1);
 }
@@ -451,17 +449,17 @@ img.cont-nom {
 /* Pie de página: footer */
 
 .pie-pagina {
-    margin-top: 96px; /* Separav el footer del contenido de arriba para que no quede pegado */
+    margin-top: 96px; /* Separa el footer del contenido superior para que no quede pegado */
     background: var(--color-fondo-header); /* Reutiliza el fondo del header */
     color: var(--color-texto);/* Adapta el color del texto al modo clao o al modo oscuro */
-    box-shadow: 0 -1px 2px rgb(0, 215, 215);/* Linea que separa el cierre de la pagina */
+    box-shadow: 0 -1px 2px rgb(0, 215, 215);/* Linea superior que separa el cierre de la pagina */
     padding: 36px 20px 18px;
     position: relative;
     width: 100%;
 }
 
 .pie-contenido {
-    max-width: 1100px;/* Mismo ancho que la sección */
+    max-width: 1100px;/* Mismo ancho que las secciones principales */
     margin: 0 auto; /* centra el bloque */
     display: grid;
     grid-template-columns: minmax(0, 1fr); /* En celular se verá 1 columna */
@@ -508,16 +506,17 @@ img.cont-nom {
     padding-top: 16px;
     text-align: center;
     font-size: small;
-    border-top: 1px solid rgb(0, 215, 215);
+    border-top: 1px solid rgb(0, 215, 215);/* Linea superior que divide el footer de los derechos de autor */
 }
 
 .pie-base p {
     margin: 0 auto;
 }
 
+/* Contenedor principal de la seccion contacto (Formulario + tarjeta de información y mapa) */
 .contenedor-contacto {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr;/* Se muestra una sola columna en celular */
     gap: 24px;
     width: 100%;
     max-width: 1100px;
@@ -538,6 +537,7 @@ img.cont-nom {
     box-shadow: 0 2px 15px -2px var(--color-sombra-boton);
 }
 
+/* Tarjeta con datos de información y mapa */
 .info-ubicacion {
     width: 100%;
     max-width: 100%;
@@ -549,6 +549,7 @@ img.cont-nom {
     display: flex;
     flex-direction: column;
     gap: 10px;
+    border-radius: var(--radio-borde);
 }
 
 .info-ubicacion h3 {
@@ -563,30 +564,33 @@ img.cont-nom {
     font-size: medium;
     line-height: 1.5;
     text-align: center;
-    overflow-wrap: anywhere;
+    overflow-wrap: anywhere;/* Evita que textos largos de informacion deforman las tarjetas en las pantallas pequeñas */
 }
 
 .mapa-contenedor {
-    margin-top: auto;
+    margin-top: auto;/* Empuja el mapa hacia la parte inferior de la tarjeta */
     padding-top: 12px;
+    border-radius: var(--radio-borde);
 }
 
 .mapa-contenedor iframe {
     width: 100%;
     height: 250px;
     border: 1px solid var(--borde-boton);
-    border-radius: 12px;
+    border-radius: var(--radio-borde);
     display: block;
 }
 
+
+/* Vista en tablets y pantallas desde 768 pixeles */
 @media (min-width: 768px) {
     header {
-        flex-wrap: nowrap;
+        flex-wrap: nowrap;/* Mantiene el header en una sola fila */
         padding: 0 32px;
     }
 
     .cont-nom {
-        flex-direction: row;
+        flex-direction: row;/* Texto a la izquierday foto de perfil a la derecha */
         justify-content: space-between;
         align-items: center;
         padding: 32px 24px;
@@ -607,18 +611,18 @@ img.cont-nom {
     }
 
     .pie-contenido {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));/* Dos columnas en el footer en tablet */
         gap: 28px 36px;
         align-items: start;
     }
 
     .t-proyectos {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, 1fr);/* Dos columnas para las tarjetas de proyectos */
         gap: 20px;
     }
 
     .contenedor-contacto {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(2, minmax(0, 1fr));/* Formulario y tarjeta de ubicacion lado a lado */
         gap: 24px;
         padding: 0 24px;
     }
@@ -632,10 +636,10 @@ img.cont-nom {
     }
 }
 
-/* Vista en computador */
+/* Vista en computador y pantallas desde los 1024 pixeles */
 @media (min-width: 1024px) {
     .t-proyectos {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(3, 1fr);/* Tres columnas para las tarjetas de proyectos */
         grid-template-rows: repeat(2, auto);
         grid-auto-rows: auto;
         gap: 24px;
@@ -646,7 +650,7 @@ img.cont-nom {
     }
 
     .pie-contenido {
-        grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1fr);
+        grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) minmax(0, 1fr);/* Tres columnas alineadas en el footer */
         gap: 32px 40px;
         align-items: start;
     }
