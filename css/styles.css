@@ -123,7 +123,7 @@ header, nav {
 
 .cont-nom {
     display: flex;
-    flex-direction: column-reverse; /* En móvil: se pone la foto arriba y el texto abajo */
+    flex-direction: column-reverse; /* En celular: se pone la foto arriba y el texto abajo */
     align-items: center;
     gap: 24px;
     width: 100%;
